@@ -1,0 +1,7 @@
+4|Cinepolis|06:00 PM|A1
+4|Cinepolis|06:00 PM|A2
+1|Asian Cinemas|06:00 PM|A1
+1|Asian Cinemas|06:00 PM|E5
+1|Asian Cinemas|06:00 PM|A2
+1|Asian Cinemas|06:00 PM|A3
+1|Asian Cinemas|06:00 PM|A4
